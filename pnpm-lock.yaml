@@ -377,7 +377,7 @@ catalogs:
       version: 0.6.0
     eslint-plugin-jsdoc:
       specifier: ^65.5.7
-      version: 65.5.7
+      version: 65.6.3
     eslint-plugin-jsonc:
       specifier: ^3.4.2
       version: 3.4.2
@@ -555,7 +555,7 @@ importers:
         version: 0.6.0(eslint@10.15.0(jiti@2.7.0))
       eslint-plugin-jsdoc:
         specifier: catalog:prod
-        version: 65.5.7(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3)
+        version: 65.6.3(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3)
       eslint-plugin-jsonc:
         specifier: catalog:prod
         version: 3.4.2(eslint@10.15.0(jiti@2.7.0))
@@ -1188,8 +1188,8 @@ packages:
     resolution: {integrity: sha512-WivZqV5jPTYDQJgIMp0hTsyQESKYNY6yCJr4b0l84tYtQntkAMkc6zARh2vlRQyeg4aYHPUkCUDpvr2IWAiGpQ==}
     engines: {node: ^22.22.2 || >=24.15.0}
 
-  '@es-joy/jsdoccomment@1.2.2':
-    resolution: {integrity: sha512-rx7i7QK9It5ekeASWa97aBTQUO/3DAnBD6wPwjCyfmagA3jyUxmRZ6hupz92iBZVyoi/Ns35/AjHP53COPVKGQ==}
+  '@es-joy/jsdoccomment@1.2.4':
+    resolution: {integrity: sha512-aCFLuIdLW25lsNz1XGxc3NdT0HNJLH67iSkTyBwR5sZv/4mHWKjIhsc2lzA4OrQHDMvAHqKWCdVXcb9HVnEpOQ==}
     engines: {node: ^22.22.2 || >=24.15.0}
 
   '@es-joy/resolve.exports@1.2.0':
@@ -2960,8 +2960,8 @@ packages:
     peerDependencies:
       eslint: ^10.15.0
 
-  eslint-plugin-jsdoc@65.5.7:
-    resolution: {integrity: sha512-mU8DSy+2nCiz2e2QvU4jVH32fEjguVJW4mcoNJZTCvzyt4X+2MTpulBn6N177o+EIs5/IjQ8WVG8fbwRlZ7ABQ==}
+  eslint-plugin-jsdoc@65.6.3:
+    resolution: {integrity: sha512-BiAoLdbApJdXcPInJKwFM/eHng4+OpQ3fGzXME0pJihMWBYfX9HGa2N0YM9thjmckaMxCoS+/0EE9rpfWAN7vA==}
     engines: {node: ^22.22.2 || >=24.15.0}
     peerDependencies:
       eslint: ^10.15.0
@@ -5104,7 +5104,7 @@ snapshots:
     dependencies:
       '@es-joy/estraverse': 7.1.1
       '@es-joy/esutils': 3.0.0
-      '@es-joy/jsdoccomment': 1.2.2
+      '@es-joy/jsdoccomment': 1.2.4
       '@types/estree': 1.0.11
       esprima: 4.0.1
       optionator: 0.9.4
@@ -5125,7 +5125,7 @@ snapshots:
       esquery: 1.7.0
       jsdoc-type-pratt-parser: 9.0.1
 
-  '@es-joy/jsdoccomment@1.2.2':
+  '@es-joy/jsdoccomment@1.2.4':
     dependencies:
       '@types/estree': 1.0.11
       '@typescript-eslint/types': 8.74.0
@@ -6683,10 +6683,10 @@ snapshots:
     dependencies:
       eslint: 10.15.0(jiti@2.7.0)
 
-  eslint-plugin-jsdoc@65.5.7(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3):
+  eslint-plugin-jsdoc@65.6.3(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3):
     dependencies:
       '@es-joy/escodegen': 5.0.1
-      '@es-joy/jsdoccomment': 1.2.2
+      '@es-joy/jsdoccomment': 1.2.4
       '@es-joy/resolve.exports': 1.2.0
       '@typescript-eslint/utils': 8.74.0(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3)
       are-docs-informative: 0.1.2
