@@ -377,7 +377,7 @@ catalogs:
       version: 0.6.0
     eslint-plugin-jsdoc:
       specifier: ^65.5.7
-      version: 65.5.7
+      version: 65.7.5
     eslint-plugin-jsonc:
       specifier: ^3.4.2
       version: 3.4.2
@@ -555,7 +555,7 @@ importers:
         version: 0.6.0(eslint@10.15.0(jiti@2.7.0))
       eslint-plugin-jsdoc:
         specifier: catalog:prod
-        version: 65.5.7(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3)
+        version: 65.7.5(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3)
       eslint-plugin-jsonc:
         specifier: catalog:prod
         version: 3.4.2(eslint@10.15.0(jiti@2.7.0))
@@ -1188,8 +1188,8 @@ packages:
     resolution: {integrity: sha512-WivZqV5jPTYDQJgIMp0hTsyQESKYNY6yCJr4b0l84tYtQntkAMkc6zARh2vlRQyeg4aYHPUkCUDpvr2IWAiGpQ==}
     engines: {node: ^22.22.2 || >=24.15.0}
 
-  '@es-joy/jsdoccomment@1.2.2':
-    resolution: {integrity: sha512-rx7i7QK9It5ekeASWa97aBTQUO/3DAnBD6wPwjCyfmagA3jyUxmRZ6hupz92iBZVyoi/Ns35/AjHP53COPVKGQ==}
+  '@es-joy/jsdoccomment@1.2.7':
+    resolution: {integrity: sha512-qiAtIC2V/yLKBM/2Ws8dT8g6GE2nngFbzkc2VKz3cc5e4p0OVbEgmCUjNG7wAPb+cCnmgVtlH+cjz/tTUwGvmQ==}
     engines: {node: ^22.22.2 || >=24.15.0}
 
   '@es-joy/resolve.exports@1.2.0':
@@ -2765,6 +2765,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -2960,8 +2961,8 @@ packages:
     peerDependencies:
       eslint: ^10.15.0
 
-  eslint-plugin-jsdoc@65.5.7:
-    resolution: {integrity: sha512-mU8DSy+2nCiz2e2QvU4jVH32fEjguVJW4mcoNJZTCvzyt4X+2MTpulBn6N177o+EIs5/IjQ8WVG8fbwRlZ7ABQ==}
+  eslint-plugin-jsdoc@65.7.5:
+    resolution: {integrity: sha512-/9Ar+hF8TSBL6gXGgfvd6CoAMu0NMjZkQ5Ff5ZpSy9vrcu6OnfnxRwNVtQrVsp97Q/UPOhjCQludVQiFVsGRnw==}
     engines: {node: ^22.22.2 || >=24.15.0}
     peerDependencies:
       eslint: ^10.15.0
@@ -3644,6 +3645,10 @@ packages:
 
   jsdoc-type-pratt-parser@9.5.0:
     resolution: {integrity: sha512-Qu/AuBJocEUhxq187P4Ud7xGBHB+NhtrclSrS7Utkr6uNeeh8BrZ5+Ax/AGe8VXQLGY+4oYgbUp04hY8iGsIWA==}
+    engines: {node: ^22.22.2 || >=24.15.0}
+
+  jsdoc-type-pratt-parser@9.5.1:
+    resolution: {integrity: sha512-kdYJpnvQhLMYvnVVvRjn8SC/o/7bBF3sh6L+ByjLcmc+14XTAZSjJYrIUP8QFcbbhQmwPWzIWTOEHcUoXaiO3A==}
     engines: {node: ^22.22.2 || >=24.15.0}
 
   jsesc@3.1.0:
@@ -5104,7 +5109,7 @@ snapshots:
     dependencies:
       '@es-joy/estraverse': 7.1.1
       '@es-joy/esutils': 3.0.0
-      '@es-joy/jsdoccomment': 1.2.2
+      '@es-joy/jsdoccomment': 1.2.7
       '@types/estree': 1.0.11
       esprima: 4.0.1
       optionator: 0.9.4
@@ -5125,13 +5130,13 @@ snapshots:
       esquery: 1.7.0
       jsdoc-type-pratt-parser: 9.0.1
 
-  '@es-joy/jsdoccomment@1.2.2':
+  '@es-joy/jsdoccomment@1.2.7':
     dependencies:
       '@types/estree': 1.0.11
       '@typescript-eslint/types': 8.74.0
       comment-parser: 1.4.11
       esquery: 1.7.0
-      jsdoc-type-pratt-parser: 9.5.0
+      jsdoc-type-pratt-parser: 9.5.1
 
   '@es-joy/resolve.exports@1.2.0': {}
 
@@ -6683,10 +6688,10 @@ snapshots:
     dependencies:
       eslint: 10.15.0(jiti@2.7.0)
 
-  eslint-plugin-jsdoc@65.5.7(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3):
+  eslint-plugin-jsdoc@65.7.5(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3):
     dependencies:
       '@es-joy/escodegen': 5.0.1
-      '@es-joy/jsdoccomment': 1.2.2
+      '@es-joy/jsdoccomment': 1.2.7
       '@es-joy/resolve.exports': 1.2.0
       '@typescript-eslint/utils': 8.74.0(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3)
       are-docs-informative: 0.1.2
@@ -7502,6 +7507,10 @@ snapshots:
       '@types/estree': 1.0.11
 
   jsdoc-type-pratt-parser@9.5.0:
+    dependencies:
+      '@types/estree': 1.0.11
+
+  jsdoc-type-pratt-parser@9.5.1:
     dependencies:
       '@types/estree': 1.0.11
 
