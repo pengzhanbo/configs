@@ -250,7 +250,7 @@ catalogs:
       version: 5.30.9
     '@next/eslint-plugin-next':
       specifier: ^16.5.1
-      version: 16.5.1
+      version: 16.5.3
     '@prettier/plugin-xml':
       specifier: ^3.4.2
       version: 3.4.2
@@ -625,7 +625,7 @@ importers:
         version: 3.5.0(crossws@0.4.17(srvx@1.0.10))(eslint@10.16.0(jiti@2.7.0))(srvx@1.0.10)
       '@next/eslint-plugin-next':
         specifier: catalog:peer
-        version: 16.5.1(eslint@10.16.0(jiti@2.7.0))
+        version: 16.5.3(eslint@10.16.0(jiti@2.7.0))
       '@prettier/plugin-xml':
         specifier: catalog:peer
         version: 3.4.2(prettier@3.10.2)
@@ -766,7 +766,7 @@ importers:
     devDependencies:
       '@next/eslint-plugin-next':
         specifier: catalog:peer
-        version: 16.5.1(eslint@10.16.0(jiti@2.7.0))
+        version: 16.5.3(eslint@10.16.0(jiti@2.7.0))
       '@unocss/eslint-plugin':
         specifier: catalog:peer
         version: 66.14.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
@@ -1553,8 +1553,8 @@ packages:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
 
-  '@next/eslint-plugin-next@16.5.1':
-    resolution: {integrity: sha512-3OZEjHBzhqx7EdtYsF0H+u4uDoebQoCsZvnMudKtLV03CYk8dCf2RO+JrvneQHjjlSckQT8QAY7dDE9JRraqrg==}
+  '@next/eslint-plugin-next@16.5.3':
+    resolution: {integrity: sha512-n4h3UnNTOGCuab2o9msLmXKU/mWU8dkUeNzsVdq0tgRBgY3vvhR1W01vE3TfUkqvZdDnLQPd9WW4WjVgGRiqpw==}
 
   '@nodelib/fs.scandir@2.1.5':
     resolution: {integrity: sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==}
@@ -5570,7 +5570,7 @@ snapshots:
       '@tybys/wasm-util': 0.10.5
     optional: true
 
-  '@next/eslint-plugin-next@16.5.1(eslint@10.16.0(jiti@2.7.0))':
+  '@next/eslint-plugin-next@16.5.3(eslint@10.16.0(jiti@2.7.0))':
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(jiti@2.7.0))
       fast-glob: 3.3.1
