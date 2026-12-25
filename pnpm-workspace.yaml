@@ -111,7 +111,7 @@ catalogs:
     eslint-plugin-pnpm: ^1.9.1
     eslint-plugin-regexp: ^3.3.3
     eslint-plugin-toml: ^1.5.1
-    eslint-plugin-unicorn: ^80.0.0
+    eslint-plugin-unicorn: ^81.0.0
     eslint-plugin-unused-imports: ^4.4.1
     eslint-plugin-yml: ^3.10.1
     globals: ^17.15.0
