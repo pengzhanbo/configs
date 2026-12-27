@@ -344,7 +344,7 @@ catalogs:
       version: 6.1.1
     '@stylistic/stylelint-plugin':
       specifier: ^6.1.0
-      version: 6.1.0
+      version: 6.1.1
     '@typescript-eslint/eslint-plugin':
       specifier: ^8.77.0
       version: 8.77.0
@@ -904,7 +904,7 @@ importers:
         version: 6.0.1(stylelint-define-config@18.0.0(stylelint@18.3.0))(stylelint@18.3.0)
       '@stylistic/stylelint-plugin':
         specifier: catalog:prod
-        version: 6.1.0(stylelint@18.3.0)
+        version: 6.1.1(stylelint@18.3.0)
       local-pkg:
         specifier: catalog:prod
         version: 2.0.0
@@ -2233,8 +2233,8 @@ packages:
       oxlint:
         optional: true
 
-  '@stylistic/stylelint-plugin@6.1.0':
-    resolution: {integrity: sha512-M6uZ0X2f+tfWBSF4Mk68ElZSNIdELvZEJH45/byADuDzkZTU5jUh2K04iYwrY8nEWU/zDyrka25QlnQb3DVhRQ==}
+  '@stylistic/stylelint-plugin@6.1.1':
+    resolution: {integrity: sha512-A7Doq2u3ARC+3U3rlqXAH+SC5ooVkWXu6NIoV9IJcG7lvc6TdAHZl5qWCN7QxHAN3XvfvRw9NHZPCUwr4SuL+A==}
     peerDependencies:
       stylelint: ^18.1.0
 
@@ -5854,7 +5854,7 @@ snapshots:
       eslint: 10.17.0(jiti@2.7.0)
       oxlint: 1.99.0(oxlint-tsgolint@7.1.2000)
 
-  '@stylistic/stylelint-plugin@6.1.0(stylelint@18.3.0)':
+  '@stylistic/stylelint-plugin@6.1.1(stylelint@18.3.0)':
     dependencies:
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
