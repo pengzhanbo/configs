@@ -437,7 +437,7 @@ catalogs:
       version: 18.0.0
     stylelint-define-config:
       specifier: ^18.0.0
-      version: 18.0.0
+      version: 18.3.0
     stylelint-order:
       specifier: ^9.0.0
       version: 9.0.0
@@ -895,13 +895,13 @@ importers:
         version: 3.12.0
       '@stylelint-types/stylelint-order':
         specifier: catalog:prod
-        version: 8.1.4(stylelint-define-config@18.0.0(stylelint@18.3.0))(stylelint@18.3.0)
+        version: 8.1.4(stylelint-define-config@18.3.0(stylelint@18.3.0))(stylelint@18.3.0)
       '@stylelint-types/stylelint-scss':
         specifier: catalog:prod
-        version: 7.5.0(stylelint-define-config@18.0.0(stylelint@18.3.0))(stylelint@18.3.0)
+        version: 7.5.0(stylelint-define-config@18.3.0(stylelint@18.3.0))(stylelint@18.3.0)
       '@stylelint-types/stylelint-stylistic':
         specifier: catalog:prod
-        version: 6.0.1(stylelint-define-config@18.0.0(stylelint@18.3.0))(stylelint@18.3.0)
+        version: 6.0.1(stylelint-define-config@18.3.0(stylelint@18.3.0))(stylelint@18.3.0)
       '@stylistic/stylelint-plugin':
         specifier: catalog:prod
         version: 6.1.0(stylelint@18.3.0)
@@ -925,7 +925,7 @@ importers:
         version: 18.0.0(postcss@8.5.35)(stylelint@18.3.0)
       stylelint-define-config:
         specifier: catalog:prod
-        version: 18.0.0(stylelint@18.3.0)
+        version: 18.3.0(stylelint@18.3.0)
       stylelint-order:
         specifier: catalog:prod
         version: 9.0.0(stylelint@18.3.0)
@@ -4513,8 +4513,8 @@ packages:
     peerDependencies:
       stylelint: ^18.0.0
 
-  stylelint-define-config@18.0.0:
-    resolution: {integrity: sha512-7mr+AG7NwGrPprHL+JVh6z6lx3NLrHCmWC2koOWBS32YH2CELTf6lAuPJYS4QeJ4APFCt2U7mK53rklLuYvGmw==}
+  stylelint-define-config@18.3.0:
+    resolution: {integrity: sha512-D2jq59K2C1807lKeAYC9UHOtvasYUmIl212KEk4rolR3Cfn5SrxVJETebSrxDZEtC3slxueSfygMtxvAR5xleg==}
     engines: {node: '>=22.12.0', npm: '>=9', pnpm: '>=12'}
     peerDependencies:
       stylelint: '>=18.0.0'
@@ -5826,21 +5826,21 @@ snapshots:
 
   '@slidev/types@0.47.5': {}
 
-  '@stylelint-types/stylelint-order@8.1.4(stylelint-define-config@18.0.0(stylelint@18.3.0))(stylelint@18.3.0)':
+  '@stylelint-types/stylelint-order@8.1.4(stylelint-define-config@18.3.0(stylelint@18.3.0))(stylelint@18.3.0)':
     dependencies:
-      stylelint-define-config: 18.0.0(stylelint@18.3.0)
+      stylelint-define-config: 18.3.0(stylelint@18.3.0)
     optionalDependencies:
       stylelint: 18.3.0
 
-  '@stylelint-types/stylelint-scss@7.5.0(stylelint-define-config@18.0.0(stylelint@18.3.0))(stylelint@18.3.0)':
+  '@stylelint-types/stylelint-scss@7.5.0(stylelint-define-config@18.3.0(stylelint@18.3.0))(stylelint@18.3.0)':
     dependencies:
-      stylelint-define-config: 18.0.0(stylelint@18.3.0)
+      stylelint-define-config: 18.3.0(stylelint@18.3.0)
     optionalDependencies:
       stylelint: 18.3.0
 
-  '@stylelint-types/stylelint-stylistic@6.0.1(stylelint-define-config@18.0.0(stylelint@18.3.0))(stylelint@18.3.0)':
+  '@stylelint-types/stylelint-stylistic@6.0.1(stylelint-define-config@18.3.0(stylelint@18.3.0))(stylelint@18.3.0)':
     dependencies:
-      stylelint-define-config: 18.0.0(stylelint@18.3.0)
+      stylelint-define-config: 18.3.0(stylelint@18.3.0)
     optionalDependencies:
       stylelint: 18.3.0
 
@@ -8627,7 +8627,7 @@ snapshots:
       stylelint: 18.3.0
       stylelint-config-recommended: 19.1.0(stylelint@18.3.0)
 
-  stylelint-define-config@18.0.0(stylelint@18.3.0):
+  stylelint-define-config@18.3.0(stylelint@18.3.0):
     dependencies:
       csstype: 3.2.4
       stylelint: 18.3.0
