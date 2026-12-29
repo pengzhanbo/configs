@@ -370,8 +370,8 @@ catalogs:
       specifier: ^4.0.0
       version: 4.0.0
     eslint-plugin-erasable-syntax-only:
-      specifier: ^0.7.3
-      version: 0.7.3
+      specifier: ^0.8.0
+      version: 0.8.0
     eslint-plugin-import-lite:
       specifier: ^0.6.0
       version: 0.6.0
@@ -549,7 +549,7 @@ importers:
         version: 4.0.0(@typescript-eslint/typescript-estree@8.77.0(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))
       eslint-plugin-erasable-syntax-only:
         specifier: catalog:prod
-        version: 0.7.3(@typescript-eslint/parser@8.77.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
+        version: 0.8.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
       eslint-plugin-import-lite:
         specifier: catalog:prod
         version: 0.6.0(eslint@10.17.0(jiti@2.7.0))
@@ -2932,9 +2932,9 @@ packages:
       '@typescript-eslint/utils': ^8.77.0
       eslint: ^10.17.0
 
-  eslint-plugin-erasable-syntax-only@0.7.3:
-    resolution: {integrity: sha512-OYVC+RhPAe3HqJufYvCSbZZErH+G14Bw4jkUykNpdP9xQx3u/+LeuCh1VziTX54WnffDQqoKsSktLiUsRsFv0Q==}
-    engines: {node: ^20.19.0 || ^22.13.0 || >=24}
+  eslint-plugin-erasable-syntax-only@0.8.0:
+    resolution: {integrity: sha512-hpv5deUbUxnPpZpwwM/tGx8LVoqWxs6C6xOQOOpXfKeiTigzXUhgAq9ABip50Xpk2LJMwYvFelxDVf6vRKP0gA==}
+    engines: {node: ^22.22.2 || >=24}
     peerDependencies:
       '@typescript-eslint/parser': '>=8'
       eslint: ^10.17.0
@@ -6663,7 +6663,7 @@ snapshots:
       '@typescript-eslint/utils': 8.77.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
       eslint: 10.17.0(jiti@2.7.0)
 
-  eslint-plugin-erasable-syntax-only@0.7.3(@typescript-eslint/parser@8.77.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3):
+  eslint-plugin-erasable-syntax-only@0.8.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3):
     dependencies:
       '@typescript-eslint/parser': 8.77.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
       '@typescript-eslint/utils': 8.77.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
